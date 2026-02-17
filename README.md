@@ -12,6 +12,24 @@ A physically accurate 3D visualization of hydrogen-like atom orbitals using the 
 - **High Performance**: Built with Three.js and TypeScript, using GPU-accelerated point clouds.
 - **Interactive UI**: Slider to add/remove orbitals from $1s$ up to $3d$.
 
+## Visual Gallery
+
+
+### Orbitals Examples
+Here is how the probability density looks for different quantum numbers:
+
+| State | Quantum Numbers (n, l, m) | Description |
+| :--- | :--- | :--- |
+| **1s** | (1, 0, 0) | Spherical symmetry, highest density at the nucleus. |
+| **2p** | (2, 1, 0) | Two-lobed shape along the Z-axis. |
+| **3d** | (3, 2, 2) | Complex multi-lobed structure. |
+
+![1s Orbital](https://github.com/user-attachments/assets/37ba173a-74ed-4294-a089-d3acb59bd48a)
+
+![2p Orbital](https://github.com/user-attachments/assets/2504299a-5d89-4365-941d-8afc84b49faa)
+
+![3d Orbital](https://github.com/user-attachments/assets/427ff87a-f12b-4698-aea3-84d67bbbee92)
+
 ## Mathematical Background
 
 The wave function $\psi_{nlm}(r, 	heta, \phi)$ is defined as:
